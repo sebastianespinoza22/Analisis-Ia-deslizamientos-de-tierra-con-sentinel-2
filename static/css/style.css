@@ -1,0 +1,156 @@
+/* ========================= */
+/* 1. Paleta de Colores Pastel y Base */
+/* ========================= */
+:root {
+    --color-primary-light: #D5E8F3;    /* Azul Pastel principal */
+    --color-secondary-light: #F0F9FF; /* Crema/Blanco roto (Fondo) */
+    --color-accent: #86A8B9;         /* Gris Azulado (Botones/Bordes) */
+    --color-text-dark: #2C3E50;       /* Azul oscuro para texto */
+    --color-shadow: rgba(0, 0, 0, 0.08); /* Sombra suave */
+    --color-success: #D4EDDA;         /* Verde pastel para éxito */
+    --color-error: #F8D7DA;           /* Rojo pastel para error */
+}
+
+/* Base y Tipografía */
+body {
+    background-color: var(--color-secondary-light);
+    color: var(--color-text-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* ========================= */
+/* 2. Encabezado y Títulos */
+/* ========================= */
+.header {
+    background-color: var(--color-primary-light);
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px var(--color-shadow);
+}
+
+.header h1 {
+    font-weight: 600;
+    font-size: 2em;
+    margin: 0 0 5px 0;
+}
+
+.header p {
+    color: var(--color-text-dark);
+    opacity: 0.8;
+    margin: 0;
+}
+
+/* ========================= */
+/* 3. Layout Principal (Grid) */
+/* ========================= */
+.main-content {
+    display: grid;
+    grid-template-columns: 350px 1fr; /* Panel fijo de 350px y Mapa flexible */
+    gap: 25px;
+}
+
+.panel {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px var(--color-shadow);
+}
+
+.control-panel h2 {
+    color: var(--color-text-dark);
+    font-size: 1.4em;
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ========================= */
+/* 4. Formulario y Botones */
+/* ========================= */
+/* Estilo del Botón de Subir (Estilizando el input file) */
+input[type="file"] {
+    display: none;
+}
+
+.file-label {
+    display: block;
+    background-color: white;
+    color: var(--color-accent);
+    padding: 15px;
+    border: 2px dashed var(--color-accent);
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.file-label:hover {
+    background-color: var(--color-primary-light);
+}
+
+/* Botón de Ejecutar */
+.btn-submit {
+    width: 100%;
+    background-color: var(--color-accent);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #6A8795;
+}
+
+/* ========================= */
+/* 5. Mapa y Mensajes */
+/* ========================= */
+#map {
+    height: 700px; /* Un mapa más grande para mejor visualización */
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.status-msg {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 500;
+    border: 1px solid transparent;
+}
+
+/* Colores para mensajes de estado */
+.status-success {
+    background-color: var(--color-success);
+    border-color: #C3E6CB;
+    color: #155724;
+}
+
+.status-error {
+    background-color: var(--color-error);
+    border-color: #F5C6CB;
+    color: #721C24;
+}
+
+.status-loading {
+    background-color: #FFF3CD;
+    border-color: #FFEEBA;
+    color: #856404;
+}

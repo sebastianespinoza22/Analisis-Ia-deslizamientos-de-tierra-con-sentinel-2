@@ -1,0 +1,15 @@
+# Ignorar carpetas generadas
+__pycache__/
+*.pyc
+
+# Ignorar el entorno virtual (muy importante)
+venv/
+.venv/
+
+# Ignorar los archivos que Flask genera
+uploads/
+*.log
+
+# Ignorar archivos del OS
+.DS_Store
+Thumbs.db

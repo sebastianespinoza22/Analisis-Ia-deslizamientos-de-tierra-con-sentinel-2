@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detección de Deslizamientos | Alausí IA</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="bg-pastel-cream">
+        <div class="container">
+        <header class="header bg-pastel-blue">
+            <h1>📍 Detección Automática de Deslizamientos (Alausí)</h1>
+            <p>Análisis mediante Aprendizaje Profundo e Imágenes Satelitales (Copernicus).</p>
+        </header>
+
+        <main class="main-content">
+            <div class="panel control-panel">
+                <h2>Cargar y Analizar</h2>
+                <form id="upload-form" enctype="multipart/form-data">
+                    <label for="sat_image" class="file-label">Selecciona Imagen Satelital (.tif, .jp2, etc.)</label>
+                    <input type="file" name="sat_image" id="sat_image" required>
+                    <button type="submit" class="btn btn-submit">Ejecutar Detección</button>
+                </form>
+
+                <div id="status-message" class="status-msg"></div>
+            </div>
+
+            <div class="panel map-panel">
+                <div id="map"></div> </div>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="{{ url_for('static', filename='js/map.js') }}"></script>
+</body>
+</html>
